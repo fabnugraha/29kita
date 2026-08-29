@@ -1,0 +1,339 @@
+/* ═══════════════════════════════════════════
+   🎀 SAYANG WEBSITE — Animations
+   ═══════════════════════════════════════════ */
+
+/* ── Entrance Animations ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounceIn {
+  0% { opacity: 0; transform: scale(0.3); }
+  50% { transform: scale(1.08); }
+  70% { transform: scale(0.95); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.5); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0); }
+  70% { transform: scale(1.15); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* ── Continuous Animations ── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(-8px) rotate(2deg); }
+  75% { transform: translateY(4px) rotate(-2deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 5px rgba(232, 168, 84, 0.2); }
+  50% { box-shadow: 0 0 20px rgba(232, 168, 84, 0.4); }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  15% { transform: rotate(4deg); }
+  30% { transform: rotate(-4deg); }
+  45% { transform: rotate(2deg); }
+  60% { transform: rotate(-2deg); }
+  75% { transform: rotate(1deg); }
+}
+
+@keyframes swing {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+/* ── Background Particles ── */
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8); }
+  50% { opacity: 0.8; transform: scale(1.2); }
+}
+
+@keyframes heartFloat {
+  0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.6; }
+  90% { opacity: 0.6; }
+  100% { transform: translateY(-20px) rotate(360deg); opacity: 0; }
+}
+
+@keyframes leafFall {
+  0% { transform: translateY(-20px) translateX(0) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.5; }
+  50% { transform: translateY(50vh) translateX(30px) rotate(180deg); }
+  90% { opacity: 0.5; }
+  100% { transform: translateY(105vh) translateX(-20px) rotate(360deg); opacity: 0; }
+}
+
+@keyframes cloudFloat {
+  0% { transform: translateX(-200px); opacity: 0; }
+  10% { opacity: 0.3; }
+  90% { opacity: 0.3; }
+  100% { transform: translateX(calc(100vw + 200px)); opacity: 0; }
+}
+
+@keyframes pawPrint {
+  0% { opacity: 0; transform: scale(0); }
+  20% { opacity: 0.4; transform: scale(1); }
+  80% { opacity: 0.4; }
+  100% { opacity: 0; transform: scale(0.8); }
+}
+
+@keyframes flowerSpin {
+  0% { transform: rotate(0deg) scale(0.8); opacity: 0.3; }
+  50% { transform: rotate(180deg) scale(1); opacity: 0.5; }
+  100% { transform: rotate(360deg) scale(0.8); opacity: 0.3; }
+}
+
+@keyframes snowfall {
+  0% { transform: translateY(-10px) translateX(0); opacity: 0; }
+  10% { opacity: 0.6; }
+  50% { transform: translateY(50vh) translateX(20px); }
+  100% { transform: translateY(100vh) translateX(-10px); opacity: 0; }
+}
+
+/* ── Cat Animations ── */
+@keyframes catWalk {
+  0% { left: -60px; }
+  100% { left: calc(100vw + 60px); }
+}
+
+@keyframes catWalkFlip {
+  0% { right: -60px; }
+  100% { right: calc(100vw + 60px); }
+}
+
+@keyframes catTail {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}
+
+@keyframes catSleep {
+  0%, 100% { transform: scale(1) translateY(0); }
+  50% { transform: scale(1.03) translateY(-2px); }
+}
+
+@keyframes catYawn {
+  0%, 70%, 100% { transform: scaleY(1); }
+  30% { transform: scaleY(1.1); }
+  50% { transform: scaleY(0.95); }
+}
+
+@keyframes catPeek {
+  0% { transform: translateY(100%); }
+  30% { transform: translateY(30%); }
+  60% { transform: translateY(40%); }
+  100% { transform: translateY(30%); }
+}
+
+/* ── Special Effects ── */
+@keyframes confettiFall {
+  0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+}
+
+@keyframes heartExplode {
+  0% { transform: translate(0, 0) scale(0); opacity: 1; }
+  50% { opacity: 1; }
+  100% { transform: translate(var(--tx), var(--ty)) scale(1); opacity: 0; }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1) rotate(180deg); }
+}
+
+@keyframes shine {
+  0% { left: -100%; }
+  50% { left: 100%; }
+  100% { left: 100%; }
+}
+
+@keyframes ripple {
+  0% { transform: scale(0); opacity: 0.5; }
+  100% { transform: scale(4); opacity: 0; }
+}
+
+@keyframes rainHeart {
+  0% { transform: translateY(-20px) scale(0.5); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(100vh) scale(1); opacity: 0; }
+}
+
+@keyframes starRain {
+  0% { transform: translateY(-20px) rotate(0deg); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
+
+/* ── Gashapon Animations ── */
+@keyframes machineShake {
+  0%, 100% { transform: translateX(0); }
+  10% { transform: translateX(-4px) rotate(-1deg); }
+  20% { transform: translateX(4px) rotate(1deg); }
+  30% { transform: translateX(-3px) rotate(-0.5deg); }
+  40% { transform: translateX(3px) rotate(0.5deg); }
+  50% { transform: translateX(-2px); }
+  60% { transform: translateX(2px); }
+  70% { transform: translateX(-1px); }
+  80% { transform: translateX(1px); }
+}
+
+@keyframes capsuleSpin {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(90deg) scale(0.9); }
+  50% { transform: rotate(180deg) scale(1.1); }
+  75% { transform: rotate(270deg) scale(0.95); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes capsuleDrop {
+  0% { transform: translateY(-30px) rotate(0deg); opacity: 0; }
+  30% { opacity: 1; }
+  60% { transform: translateY(10px) rotate(180deg); }
+  80% { transform: translateY(-5px) rotate(280deg); }
+  100% { transform: translateY(0) rotate(360deg); opacity: 1; }
+}
+
+@keyframes capsuleOpen {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.2); }
+  50% { transform: scale(0.9); }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes lightBlink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0.3; }
+}
+
+@keyframes handlePull {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(45deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* ── Letter/Envelope Animations ── */
+@keyframes envelopeOpen {
+  0% { transform: rotateX(0deg); }
+  100% { transform: rotateX(180deg); }
+}
+
+@keyframes letterSlideUp {
+  0% { transform: translateY(80%); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes sealBreak {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.3); opacity: 0.5; }
+  100% { transform: scale(0); opacity: 0; }
+}
+
+/* ── Book/Diary Animation ── */
+@keyframes bookOpen {
+  0% { transform: perspective(800px) rotateY(0deg); }
+  100% { transform: perspective(800px) rotateY(-180deg); }
+}
+
+@keyframes pageFlip {
+  0% { transform: perspective(600px) rotateY(0deg); opacity: 1; }
+  100% { transform: perspective(600px) rotateY(-180deg); opacity: 0; }
+}
+
+/* ── Card Animations ── */
+@keyframes cardFlip {
+  0% { transform: perspective(600px) rotateY(0deg); }
+  100% { transform: perspective(600px) rotateY(180deg); }
+}
+
+@keyframes cardReveal {
+  0% { transform: perspective(600px) rotateY(180deg); }
+  100% { transform: perspective(600px) rotateY(360deg); }
+}
+
+@keyframes cardTilt {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+}
+
+/* ── Typing Cursor ── */
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.typing-cursor::after {
+  content: '|';
+  animation: blink 0.8s step-end infinite;
+  color: var(--coklat-kopi);
+  font-weight: 300;
+}
+
+/* ── Delay Utility Classes ── */
+.delay-1 { animation-delay: 0.1s !important; transition-delay: 0.1s !important; }
+.delay-2 { animation-delay: 0.2s !important; transition-delay: 0.2s !important; }
+.delay-3 { animation-delay: 0.3s !important; transition-delay: 0.3s !important; }
+.delay-4 { animation-delay: 0.4s !important; transition-delay: 0.4s !important; }
+.delay-5 { animation-delay: 0.5s !important; transition-delay: 0.5s !important; }
+.delay-6 { animation-delay: 0.6s !important; transition-delay: 0.6s !important; }
+.delay-7 { animation-delay: 0.7s !important; transition-delay: 0.7s !important; }
+.delay-8 { animation-delay: 0.8s !important; transition-delay: 0.8s !important; }
+.delay-9 { animation-delay: 0.9s !important; transition-delay: 0.9s !important; }
+.delay-10 { animation-delay: 1s !important; transition-delay: 1s !important; }
+
+/* ── Animation Utility Classes ── */
+.anim-float { animation: float 3s ease-in-out infinite; }
+.anim-float-slow { animation: floatSlow 5s ease-in-out infinite; }
+.anim-pulse { animation: pulse 2s ease-in-out infinite; }
+.anim-wiggle { animation: wiggle 1s ease-in-out; }
+.anim-swing { animation: swing 3s ease-in-out infinite; }
+.anim-breathe { animation: breathe 4s ease-in-out infinite; }
+.anim-bounce-in { animation: bounceIn 0.8s var(--ease-bounce) both; }
+.anim-fade-up { animation: fadeUp 0.6s var(--ease-out) both; }
+.anim-pop-in { animation: popIn 0.5s var(--ease-bounce) both; }
+.anim-scale-in { animation: scaleIn 0.5s var(--ease-bounce) both; }

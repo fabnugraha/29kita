@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sebuah tempat kecil yang dibuat khusus untuk Sayang ❤️">
+  <title>Untuk Sayang ❤️</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Fredoka:wght@300;400;500;600;700&family=Baloo+2:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/sections.css">
+
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    if (window.location.hash) {
+      try {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      } catch (e) {}
+    }
+    window.scrollTo(0, 0);
+  </script>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════
+       BACKGROUND ANIMATIONS LAYER
+       ═══════════════════════════════════ -->
+  <div id="bg-layer"></div>
+
+  <!-- ═══════════════════════════════════
+       EFFECTS CONTAINER (confetti, hearts)
+       ═══════════════════════════════════ -->
+  <div class="effects-container" id="effects-container"></div>
+
+  <!-- ═══════════════════════════════════
+       OPENING OVERLAY
+       ═══════════════════════════════════ -->
+  <div class="opening-overlay" id="opening-overlay">
+    <div class="opening-cat" id="opening-cat">🐱</div>
+    <div class="opening-letter" id="opening-letter" style="top: 38%; left: 55%;">💌</div>
+    <div class="opening-text" id="opening-text">
+      <p class="typing-line" data-delay="500">Halo Sayang ❤️</p>
+      <p class="typing-line" data-delay="1800">Aku bikin tempat kecil ini khusus buat kamu.</p>
+      <p class="typing-line" data-delay="3200">Isinya banyak hal random.</p>
+      <p class="typing-line" data-delay="4500">Tapi semuanya tentang kamu. 🌷</p>
+    </div>
+    <button class="btn btn-primary opening-btn" id="opening-btn" data-delay="6000">Buka ❤️</button>
+  </div>
+
+
+
+  <!-- ═══════════════════════════════════
+       NAVBAR
+       ═══════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <button class="nav-item active" data-target="home">
+      <span class="nav-icon">🏠</span>
+      <span class="nav-label">Home</span>
+    </button>
+    <button class="nav-item" data-target="about">
+      <span class="nav-icon">💝</span>
+      <span class="nav-label">Baby</span>
+    </button>
+    <button class="nav-item" data-target="likes">
+      <span class="nav-icon">✨</span>
+      <span class="nav-label">Things</span>
+    </button>
+    <button class="nav-item" data-target="daily">
+      <span class="nav-icon">📖</span>
+      <span class="nav-label">Daily</span>
+    </button>
+    <button class="nav-item" data-target="playlist">
+      <span class="nav-icon">🎵</span>
+      <span class="nav-label">Songs</span>
+    </button>
+    <button class="nav-item" data-target="reasons">
+      <span class="nav-icon">💌</span>
+      <span class="nav-label">Reasons</span>
+    </button>
+    <button class="nav-item" data-target="letters">
+      <span class="nav-icon">✉️</span>
+      <span class="nav-label">Messages</span>
+    </button>
+    <button class="nav-item" data-target="book">
+      <span class="nav-icon">💭</span>
+      <span class="nav-label">Thoughts</span>
+    </button>
+    <button class="nav-item" data-target="gashapon">
+      <span class="nav-icon">🎮</span>
+      <span class="nav-label">Gacha</span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════════════════════
+       MAIN CONTENT
+       ═══════════════════════════════════ -->
+  <main id="main-content">
+
+    <!-- ── SECTION 0: HOME ── -->
+    <section id="home" class="section">
+
+      <!-- Floating decorative elements -->
+      <div class="home-deco home-deco-heart1">&#10084;</div>
+      <div class="home-deco home-deco-heart2">&#10084;</div>
+      <div class="home-deco home-deco-heart3">&#10084;</div>
+      <div class="home-deco home-deco-star1">&#10022;</div>
+      <div class="home-deco home-deco-star2">&#10022;</div>
+      <div class="home-deco home-deco-sparkle1">&#10024;</div>
+      <div class="home-deco home-deco-sparkle2">&#10024;</div>
+
+      <!-- Cat scene: cat holding a love letter -->
+      <div class="home-cat-scene reveal">
+        <div class="home-cat-body">
+          <div class="home-cat-face">
+            <div class="cat-ear cat-ear-left"></div>
+            <div class="cat-ear cat-ear-right"></div>
+            <div class="cat-eye cat-eye-left"></div>
+            <div class="cat-eye cat-eye-right"></div>
+            <div class="cat-nose"></div>
+            <div class="cat-mouth"></div>
+            <div class="cat-blush cat-blush-left"></div>
+            <div class="cat-blush cat-blush-right"></div>
+          </div>
+          <div class="home-cat-paws">
+            <div class="cat-paw cat-paw-left"></div>
+            <div class="cat-paw cat-paw-right"></div>
+          </div>
+          <div class="home-love-letter">
+            <span class="love-letter-heart">&#10084;</span>
+          </div>
+          <div class="cat-tail"></div>
+        </div>
+      </div>
+
+      <!-- Welcome text with staggered animation -->
+      <div class="home-text-wrap">
+        <p class="home-greeting reveal delay-2">Halo, Sayang...</p>
+        <h1 class="reveal delay-3">A Place Where You’re <span class="text-gradient">Always Loved</span></h1>
+        <p class="hero-sub reveal delay-4">Whenever you miss me, need a little comfort, or just want to feel loved, come back here. This little place will always be yours.</p>
+      </div>
+
+      <!-- Day counter -->
+      <div class="home-counter-wrap reveal delay-5">
+        <div class="home-counter-card">
+          <span class="counter-label">Still choosing you, every day.</span>
+          <div class="counter-number" id="day-counter">...</div>
+          <span class="counter-label">days with you, and counting ♡</span>
+        </div>
+      </div>
+
+      <!-- Scroll down indicator -->
+      <div class="home-scroll-hint reveal delay-6">
+        <div class="scroll-arrow-wrap">
+          <div class="scroll-arrow"></div>
+        </div>
+        <span>Keep going, sayang~</span>
+      </div>
+    </section>
+
+    <!-- ── SECTION 1: TENTANG SAYANG (A TINY BOOK) ── -->
+    <section id="about" class="section">
+      <div class="section-header reveal">
+        <h2>A Tiny Book About My Sayang ♡</h2>
+        <p>Little things I love remembering about you.</p>
+      </div>
+
+      <!-- OPEN SCRAPBOOK BOOK -->
+      <div class="scrapbook-wrapper reveal-scale delay-2">
+        <div class="scrapbook-book">
+          <!-- Book Binder Spine -->
+          <div class="scrapbook-binder"></div>
+          <div class="scrapbook-ribbon"></div>
+
+          <!-- LEFT PAGE: PROFILE & AVATAR -->
+          <div class="scrapbook-page scrapbook-page-left">
+            <div class="page-deco page-deco-top-left">🌸</div>
+            <div class="page-deco page-deco-sparkle">✨</div>
+            <div class="page-deco page-deco-heart">💕</div>
+
+            <!-- Avatar Frame -->
+            <div class="avatar-container">
+              <div class="tape tape-top-center tape-pink"></div>
+              <div class="avatar-frame">
+                <div class="avatar-photo" id="about-photo">
+                  <img src="images/nana.jpg" alt="Foto Nana" id="nana-profile-img">
+                </div>
+              </div>
+            </div>
+
+            <!-- Profile Details -->
+            <div class="profile-info">
+              <h3 class="profile-name">Nana</h3>
+              <div class="profile-badge">Sayang</div>
+              <div class="profile-note-card">
+                <p class="profile-note-text">The cutest girl in my world. ♡</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT PAGE: IDENTITY LIST -->
+          <div class="scrapbook-page scrapbook-page-right">
+            <div class="identity-sheet">
+              <div class="tape tape-top-right"></div>
+
+              <ul class="identity-list">
+                <!-- 1. Birthday -->
+                <li class="identity-item">
+                  <span class="item-icon">🎂</span>
+                  <span class="item-label">Birthday</span>
+                  <span class="item-value">22 Februari 2007</span>
+                </li>
+
+                <!-- 2. Zodiac -->
+                <li class="identity-item">
+                  <span class="item-icon">✨</span>
+                  <span class="item-label">Zodiac</span>
+                  <span class="item-value">Pisces</span>
+                </li>
+
+                <!-- 3. Favorite Color -->
+                <li class="identity-item">
+                  <span class="item-icon">🎨</span>
+                  <span class="item-label">Favorite Color</span>
+                  <span class="item-value">Brown</span>
+                </li>
+
+                <!-- 4. Favorite Food -->
+                <li class="identity-item">
+                  <span class="item-icon">🍜</span>
+                  <span class="item-label">Favorite Food</span>
+                  <span class="item-value">Anything sweets</span>
+                </li>
+
+                <!-- 5. Favorite Drink -->
+                <li class="identity-item">
+                  <span class="item-icon">🥤</span>
+                  <span class="item-label">Favorite Drink</span>
+                  <span class="item-value">Matcha</span>
+                </li>
+
+                <!-- 6. Love Language -->
+                <li class="identity-item">
+                  <span class="item-icon">💗</span>
+                  <span class="item-label">Love Language</span>
+                  <span class="item-value">Words of Affirmation</span>
+                </li>
+
+                <!-- 7. Favorite Animal -->
+                <li class="identity-item">
+                  <span class="item-icon">🐱</span>
+                  <span class="item-label">Favorite Animal</span>
+                  <span class="item-value">Cat</span>
+                </li>
+
+                <!-- 8. Hobby -->
+                <li class="identity-item">
+                  <span class="item-icon">🌷</span>
+                  <span class="item-label">Hobby</span>
+                  <span class="item-value">Bobo</span>
+                </li>
+              </ul>
+
+              <div class="sheet-sticker">🧸</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Permanent Note Box Below Book -->
+      <div class="about-note-box reveal delay-4">
+        <div class="tape tape-top-center"></div>
+        <p class="about-note-text">
+          Yes, I remember these things about you.<br>
+          Boyfriend duties, sayang ♡
+        </p>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2: THE NANA MANUAL ── -->
+    <section id="likes" class="section">
+      <div class="section-header reveal">
+        <h2>✨ The Nana Manual ♡ ✨</h2>
+        <p class="manual-header-sub">A very important guide to my favorite person.</p>
+      </div>
+
+      <!-- Book Container (Tabs attached to top edge of book cover) -->
+      <div class="manual-book-wrapper reveal-scale delay-2">
+        <!-- Chapter Tabs -->
+        <div class="manual-tabs">
+          <button class="manual-tab active" data-ch="0"><span class="tab-num">1</span> Things She Loves 💗</button>
+          <button class="manual-tab" data-ch="1"><span class="tab-num">2</span> Comfort Menu 🍜</button>
+          <button class="manual-tab" data-ch="2"><span class="tab-num">3</span> Nana Being Nana 🐱</button>
+          <button class="manual-tab" data-ch="3"><span class="tab-num">4</span> Absolutely Not 🚫</button>
+          <button class="manual-tab" data-ch="4"><span class="tab-num">5</span> Handle With Love 💌</button>
+        </div>
+
+        <div class="manual-book">
+          <!-- Spiral Ring Binder -->
+          <div class="manual-rings">
+            <div class="ring-hole-pair"><span class="hole left"></span><span class="spiral-loop"></span><span class="hole right"></span></div>
+            <div class="ring-hole-pair"><span class="hole left"></span><span class="spiral-loop"></span><span class="hole right"></span></div>
+            <div class="ring-hole-pair"><span class="hole left"></span><span class="spiral-loop"></span><span class="hole right"></span></div>
+            <div class="ring-hole-pair"><span class="hole left"></span><span class="spiral-loop"></span><span class="hole right"></span></div>
+            <div class="ring-hole-pair"><span class="hole left"></span><span class="spiral-loop"></span><span class="hole right"></span></div>
+            <div class="ring-hole-pair"><span class="hole left"></span><span class="spiral-loop"></span><span class="hole right"></span></div>
+            <div class="ring-hole-pair"><span class="hole left"></span><span class="spiral-loop"></span><span class="hole right"></span></div>
+            <div class="ring-hole-pair"><span class="hole left"></span><span class="spiral-loop"></span><span class="hole right"></span></div>
+          </div>
+
+          <!-- Left Page -->
+          <div class="manual-page manual-page-left" id="manual-page-left">
+            <!-- JS fills this -->
+          </div>
+
+          <!-- Right Page -->
+          <div class="manual-page manual-page-right" id="manual-page-right">
+            <!-- JS fills this -->
+          </div>
+        </div>
+
+        <!-- Prev / Next Buttons -->
+        <button class="manual-nav manual-nav-prev" id="manual-prev" aria-label="Previous chapter">‹</button>
+        <button class="manual-nav manual-nav-next" id="manual-next" aria-label="Next chapter">›</button>
+      </div>
+
+      <!-- Footer Note -->
+      <div class="manual-footer-note reveal delay-3">
+        <p>Every little thing about you is my favorite. ♡</p>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: DIARY (B'S DAILY ACTIVITIES) ── -->
+    <section id="daily" class="section">
+      <div class="section-header reveal">
+        <h2>B’s Daily Activities ♡</h2>
+        <p class="diary-header-sub">Little notes from my days, written just for you.</p>
+      </div>
+
+      <div class="diary-scrapbook-stream-wrapper delay-1" id="diaryEntries">
+        <!-- Left Spine / Binder Cord with Rope & Heart Beads -->
+        <div class="diary-binder-rope">
+          <div class="rope-line"></div>
+          <span class="rope-bead bead-1">💕</span>
+          <span class="rope-bead bead-2">💕</span>
+          <span class="rope-bead bead-3">💕</span>
+          <span class="rope-bead bead-4">💕</span>
+        </div>
+
+        <!-- Vertical List of Single Scrapbook Sheets -->
+        <div class="diary-scrapbook-stream" id="diary-scrapbook-stream">
+          <!-- Rendered by JS from daily.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: PLAYLIST ── -->
+    <section id="playlist" class="section">
+      <div class="section-header reveal">
+        <h2>Lagu yang Mengingatkan Tentang Sayang 🎵</h2>
+        <p>Lagu-lagu yang selalu bikin aku ingat kamu. Dengarkan playlist kita di Spotify ♡</p>
+      </div>
+
+      <div class="playlist-container reveal-scale delay-2">
+        <!-- Playlist Header -->
+        <div class="playlist-spotify-header">
+          <div class="playlist-cover-art" id="playlist-cover-art">
+            ❤️
+          </div>
+          <div class="playlist-info-block">
+            <span class="playlist-tag">PLAYLIST ROMANTIS</span>
+            <h3 class="playlist-main-title">Untuk Sayang ❤️</h3>
+            <p class="playlist-description">Lagu-lagu yang selalu bikin aku ingat kamu. Playlist ini dibuat dengan penuh cinta khusus buat kamu. ✨</p>
+            <div class="playlist-stats">
+              <span class="stat-author">Dari Sayangmu</span> • 
+              <span class="stat-count" id="playlist-total-tracks">12 lagu</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Playlist Action Controls -->
+        <div class="playlist-spotify-controls">
+          <a href="https://open.spotify.com/intl-id/track/1dB1kzLOjTcmSHttRd8bnV?si=b1a9c0e72bc1410f" target="_blank" rel="noopener noreferrer" class="btn-play-all-spotify" title="Buka Playlist di Spotify">
+            🎧 Buka Playlist di Spotify
+          </a>
+        </div>
+
+        <!-- Playlist Tracklist Table -->
+        <div class="spotify-tracklist-container">
+          <table class="spotify-table">
+            <thead>
+              <tr>
+                <th class="col-num">#</th>
+                <th class="col-title">JUDUL &amp; PENYANYI</th>
+                <th class="col-play">SPOTIFY</th>
+              </tr>
+            </thead>
+            <tbody id="spotify-tracks-body">
+              <!-- Generated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 5: 100 ALASAN ── -->
+    <section id="reasons" class="section">
+      <div class="section-header reveal">
+        <h2>100 Alasan Aku Sayang Kamu 💝</h2>
+        <p>Setiap klik, satu alasan terbuka ✨</p>
+      </div>
+
+      <div class="reasons-machine reveal-scale delay-2">
+        <button class="btn btn-cute" id="reason-btn" onclick="revealReason()">
+          🎲 Buka Alasan Random
+        </button>
+        <p style="font-size: 0.8rem; color: var(--coklat-susu); margin-top: 8px; opacity: 0.85;">(Membuka 1 alasan yang belum terbuka secara acak)</p>
+
+        <div class="reasons-progress" id="reasons-progress" style="margin-top: 32px;">
+          <p class="progress-label"><span id="reasons-count">0</span>/100 alasan ditemukan</p>
+          <div class="progress-bar">
+            <div class="progress-fill" id="reasons-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="reasons-collection" id="reasons-collection">
+          <h3>📦 Koleksi Alasan</h3>
+          <div class="collection-grid" id="collection-grid">
+            <!-- Generated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reasons Modal -->
+    <div class="modal-overlay" id="reasons-modal">
+      <div class="modal-content text-center" style="max-width: 440px;">
+        <button class="modal-close" onclick="closeReasonsModal()">✕</button>
+        <div class="reason-popup-content" style="padding-top: 12px;">
+          <span class="reason-number" id="popup-reason-number" style="font-family: var(--font-heading); font-size: 0.85rem; letter-spacing: 2px; color: var(--coklat-susu); text-transform: uppercase; display: block; margin-bottom: 16px;"></span>
+          <p class="reason-text" id="popup-reason-text" style="font-family: var(--font-heading); font-size: 1.3rem; line-height: 1.6; color: var(--coklat-kopi); margin-bottom: 20px;"></p>
+          <span class="reason-emoji" id="popup-reason-emoji" style="font-size: 3rem; display: block; margin-bottom: 24px;"></span>
+          <button class="btn btn-secondary" onclick="closeReasonsModal()">Tutup 💖</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SECTION 6: SURAT DIGITAL ── -->
+    <section id="letters" class="section">
+      <div class="section-header reveal">
+        <h2>Buka Saat... 💌</h2>
+        <p>Rak surat kecil ini isinya kata-kata dari hati ❤️</p>
+      </div>
+
+      <div class="ow-container reveal">
+        <!-- Corner Decorations -->
+        <span class="ow-deco ow-deco-flower-tl">🌷</span>
+        <span class="ow-deco ow-deco-heart-tr">💕</span>
+        <span class="ow-deco ow-deco-sparkle-bl">✨</span>
+        <span class="ow-deco ow-deco-heart-br">🤎</span>
+
+        <div class="ow-shelf-wrapper">
+          <div class="ow-envelope-grid" id="ow-envelope-grid">
+            <!-- JS renders envelopes here -->
+          </div>
+          <!-- Pagination -->
+          <div class="ow-pagination" id="ow-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal Overlay for Opened Letter -->
+    <div class="ow-modal-overlay" id="ow-modal">
+      <div class="ow-modal-card" id="ow-modal-card">
+        <button class="ow-modal-close-x" id="ow-modal-close-x" aria-label="Tutup Modal">✕</button>
+        <div class="ow-modal-paper">
+          <div class="ow-modal-paperclip">📎</div>
+          <div class="ow-modal-heart-deco">💗</div>
+          <div class="ow-modal-header">
+            <span class="ow-modal-badge">Buka Saat:</span>
+            <h3 class="ow-modal-title" id="ow-modal-title"></h3>
+          </div>
+          <div class="ow-modal-body-scroll">
+            <div class="ow-modal-body" id="ow-modal-body"></div>
+          </div>
+        </div>
+        <button class="ow-modal-btn-close" id="ow-modal-btn-close">♡ Tutup surat</button>
+      </div>
+    </div>
+
+
+
+    <!-- ── SECTION 7: A LITTLE BOOK ── -->
+    <section id="book" class="section">
+      <div class="section-header reveal">
+        <h2>Random Thoughts About You ♡</h2>
+        <div class="header-line-accent">— ♡ —</div>
+        <p>Little thoughts about you that live in my head.</p>
+      </div>
+
+      <div class="single-notebook-wrapper reveal-scale delay-1">
+        <!-- Background Layered Papers (peek out behind card) -->
+        <div class="notebook-back-paper-left"></div>
+        <div class="notebook-back-paper-right"></div>
+
+        <!-- Main Notebook Scrapbook Card -->
+        <div class="single-notebook-card">
+          <!-- Punched Binder Holes on Left Edge -->
+          <div class="notebook-punched-holes">
+            <span class="hole"></span>
+            <span class="hole"></span>
+            <span class="hole"></span>
+            <span class="hole"></span>
+            <span class="hole"></span>
+            <span class="hole"></span>
+            <span class="hole"></span>
+            <span class="hole"></span>
+            <span class="hole"></span>
+          </div>
+
+          <!-- Elastic Closure Strap on Right Edge -->
+          <div class="notebook-elastic-strap"></div>
+
+          <!-- Soft Pink Dashed Inner Border -->
+          <div class="notebook-stitched-border"></div>
+
+          <!-- Decorative Accents matching reference image -->
+          <div class="notebook-decos">
+            <!-- Top Left Gingham Tape -->
+            <div class="notebook-washi-tape"></div>
+            <!-- Top Right Clip -->
+            <div class="notebook-paperclip">📎</div>
+            <!-- Top Center Heart Ray Ornament -->
+            <div class="notebook-top-heart-ray">═ ♡ ═</div>
+            <!-- Sparkles -->
+            <div class="notebook-sparkle-left">✨</div>
+            <div class="notebook-sparkle-right">✨</div>
+            <!-- Bottom Center Accent Line -->
+            <div class="notebook-bottom-accent-line">— ♡ —</div>
+            <!-- Bottom Left Paw Print & Hearts -->
+            <div class="notebook-paw-print">🐾</div>
+            <div class="notebook-mini-hearts">💕</div>
+            <!-- Bottom Right Dried Flowers & Tape -->
+            <div class="notebook-dried-flower">🌾</div>
+            <div class="notebook-flower-tape"></div>
+            <div class="notebook-flower-mini-heart">💕</div>
+          </div>
+
+          <!-- Notebook Main Content Area -->
+          <div class="single-notebook-content">
+            <!-- Centered Paragraph Text -->
+            <div class="little-book-paragraph" id="little-book-paragraph">
+              <!-- Rendered by JS from book.js -->
+            </div>
+
+            <!-- Navigation Controls: [ ← ] [ Another one ♡ ] [ → ] -->
+            <div class="little-book-controls">
+              <button class="little-book-arrow-btn" id="little-book-prev" aria-label="Previous note" title="Sebelumnya">←</button>
+              <button class="little-book-random-btn" id="little-book-random">Another one ♡</button>
+              <button class="little-book-arrow-btn" id="little-book-next" aria-label="Next note" title="Berikutnya">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 8: GASHAPON ── -->
+    <section id="gashapon" class="section">
+      <div class="section-header reveal">
+        <h2>Mesin Gashapon 🎮</h2>
+        <p>Putar handle-nya dan lihat apa yang kamu dapat! 🐱</p>
+      </div>
+
+      <div class="gashapon-wrapper reveal-scale delay-2">
+        <!-- MACHINE -->
+        <div class="gashapon-machine" id="gashapon-machine">
+          <div class="machine-cat">🐱</div>
+          <div class="machine-dome" id="machine-dome">
+            <div class="dome-capsules" id="dome-capsules">
+              <!-- Mini capsules generated by JS -->
+            </div>
+          </div>
+          <div class="machine-body">
+            <div class="machine-lights" id="machine-lights">
+              <div class="machine-light" style="background:#F4C2C2;"></div>
+              <div class="machine-light" style="background:#FFF3B0;"></div>
+              <div class="machine-light" style="background:#B5EAD7;"></div>
+            </div>
+            <div class="machine-handle" id="gashapon-handle" title="Putar!">
+              🐾
+            </div>
+            <div class="machine-slot" id="machine-slot"></div>
+          </div>
+        </div>
+
+        <!-- RESULT -->
+        <div class="gashapon-result" id="gashapon-result">
+          <p style="font-family:var(--font-heading);color:var(--coklat-susu);">Kapsul keluar! Klik untuk buka 🎉</p>
+          <div class="result-capsule" id="result-capsule" onclick="openCapsule()">
+            <div class="capsule-shine"></div>
+            ❓
+          </div>
+        </div>
+
+        <!-- OPENED CARD -->
+        <div id="gashapon-card-wrapper" style="display:none;">
+          <div class="gashapon-card" id="gashapon-card">
+            <div class="card-category" id="gashapon-category"></div>
+            <p class="card-message" id="gashapon-message"></p>
+          </div>
+          <button class="btn btn-secondary" style="margin-top:16px;" onclick="resetGashapon()">Putar Lagi! 🎰</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-cat" id="footer-cat">😺</div>
+    <p class="footer-text">
+      Dibuat dengan sepenuh <span class="footer-heart">❤️</span> untuk Sayang
+    </p>
+    <p class="footer-text" style="font-size:0.8rem;margin-top:8px;opacity:0.5;">
+      🐱 meong~ 🐱
+    </p>
+  </footer>
+
+  <!-- ═══════════════════════════════════
+       SCRIPTS
+       ═══════════════════════════════════ -->
+  <script src="js/storage.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/opening.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/about.js"></script>
+  <script src="js/manual.js"></script>
+  <script src="js/daily.js"></script>
+  <script src="js/playlist.js"></script>
+  <script src="js/reasons.js"></script>
+  <script src="js/letters.js"></script>
+  <script src="js/book.js"></script>
+  <script src="js/gashapon.js"></script>
+  <script src="js/easter-eggs.js"></script>
+</body>
+</html>
